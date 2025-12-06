@@ -1,15 +1,15 @@
----
+
 id: chapter-10-robot-labs
 title: Tips for Real Robots & Labs
 sidebar_label: Chapter 10
 sidebar_position: 10
----
+
 
 # Tips for Real Robots & Labs
 
 Building a real **Physical AI lab** can be expensive, but there are ways to start **small and practical**.
 
----
+
 
 ## 1. Workstations for Simulation
 
@@ -18,7 +18,7 @@ Building a real **Physical AI lab** can be expensive, but there are ways to star
 - OS: Ubuntu 22.04 LTS  
 - CPU & RAM: Intel i7 / 64GB for smooth simulation  
 
----
+
 
 ## 2. Edge Computing Kits
 
@@ -27,7 +27,7 @@ Building a real **Physical AI lab** can be expensive, but there are ways to star
 - **Actuators:** Motors and servos for arms and legs  
 - Affordable kit: ~$700 (Jetson + sensors + misc parts)  
 
----
+
 
 ## 3. Robots for Practice
 
@@ -43,7 +43,7 @@ Building a real **Physical AI lab** can be expensive, but there are ways to star
 - Full biped robots like Unitree G1 (~$3,000–$16,000)  
 - Can walk dynamically and run full AI stack  
 
----
+
 
 ## 4. Cloud-Based Labs (Optional)
 
@@ -51,7 +51,7 @@ Building a real **Physical AI lab** can be expensive, but there are ways to star
 - Train in the cloud, then deploy to local Jetson for real-time control  
 - Reduces hardware cost but may add latency  
 
----
+
 
 ## 5. Tips for Beginners
 
@@ -60,7 +60,7 @@ Building a real **Physical AI lab** can be expensive, but there are ways to star
 - Combine **ROS 2 + AI models** gradually  
 - Keep a **logbook** of experiments and results  
 
----
+
 
 ## Summary
 

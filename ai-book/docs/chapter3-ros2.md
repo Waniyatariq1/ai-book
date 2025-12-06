@@ -1,16 +1,16 @@
----
+
 id: chapter-3-ros2
 title: ROS 2 Basics
 sidebar_label: Chapter 3
 sidebar_position: 3
----
+
 
 # ROS 2 Basics
 
 **ROS 2 (Robot Operating System 2)** is the software that lets robots **think and act**.  
 Think of it as the robot’s **nervous system**.
 
----
+
 
 ## 1. What ROS 2 Does
 
@@ -21,7 +21,7 @@ ROS 2 helps robots:
 - Communicate between different parts of the robot  
 - Run AI models for perception and decision-making  
 
----
+
 
 ## 2. Key Concepts
 
@@ -41,7 +41,7 @@ ROS 2 helps robots:
 - Like services, but for tasks that take time  
 - Example: “Walk to the door” → updates progress until done  
 
----
+
 
 ## 3. ROS 2 Workflow
 
@@ -50,7 +50,7 @@ ROS 2 helps robots:
 3. Control motors or actuators  
 4. Add AI models to make decisions  
 
----
+
 
 ## 4. Why ROS 2 Matters
 
@@ -59,7 +59,7 @@ ROS 2 helps robots:
 - Works on **simulated and real robots**  
 - Supports Python and C++  
 
----
+
 
 ## Summary
 

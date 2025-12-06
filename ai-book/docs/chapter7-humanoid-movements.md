@@ -1,16 +1,16 @@
----
+
 id: chapter-7-humanoid-movements
 title: Humanoid Movements
 sidebar_label: Chapter 7
 sidebar_position: 7
----
+
 
 # Humanoid Movements
 
 Humanoid robots need to **move like humans**.  
 This includes **walking, balancing, and using arms**.
 
----
+
 
 ## 1. Walking and Legs
 
@@ -19,7 +19,7 @@ This includes **walking, balancing, and using arms**.
 - Robot uses sensors (IMU, force sensors) to avoid falling  
 - Example: Unitree or Digit robots  
 
----
+
 
 ## 2. Arms and Hands
 
@@ -28,7 +28,7 @@ This includes **walking, balancing, and using arms**.
 - Robots can pick up objects using **inverse kinematics**  
 - Example: Pick up a cup → arm moves → hand grasps  
 
----
+
 
 ## 3. Balance and Posture
 
@@ -36,7 +36,7 @@ This includes **walking, balancing, and using arms**.
 - Robot adjusts motors to stay upright  
 - Walking on uneven ground requires **real-time feedback**  
 
----
+
 
 ## 4. Motion Planning
 
@@ -47,7 +47,7 @@ This includes **walking, balancing, and using arms**.
   3. Move legs and arms  
 - AI models can help robot **walk safely**  
 
----
+
 
 ## Summary
 

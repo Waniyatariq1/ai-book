@@ -1,16 +1,16 @@
----
+
 id: chapter-5-ai-models
 title: AI Models for Robots
 sidebar_label: Chapter 5
 sidebar_position: 5
----
+
 
 # AI Models for Robots
 
 Robots need AI to **see, hear, and decide**.  
 AI models help robots understand the world and act intelligently.
 
----
+
 
 ## 1. Vision Models
 
@@ -19,7 +19,7 @@ AI models help robots understand the world and act intelligently.
 - Use cameras or depth sensors  
 - Popular models: YOLO, MobileNet  
 
----
+
 
 ## 2. Voice Models
 
@@ -28,7 +28,7 @@ AI models help robots understand the world and act intelligently.
 - Use microphones and speech recognition AI  
 - OpenAI Whisper is a common voice model  
 
----
+
 
 ## 3. Language Models
 
@@ -36,7 +36,7 @@ AI models help robots understand the world and act intelligently.
 - Example: “Clean the room” → Robot plans steps: move → pick → place  
 - Uses LLMs (Large Language Models) like GPT  
 
----
+
 
 ## 4. Combining Vision, Voice, and Action
 
@@ -48,7 +48,7 @@ AI models help robots understand the world and act intelligently.
   3. Plan movement → move arm  
   4. Pick up cup → complete task  
 
----
+
 
 ## Summary
 

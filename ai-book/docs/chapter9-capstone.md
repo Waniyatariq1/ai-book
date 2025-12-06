@@ -1,9 +1,9 @@
----
+
 id: chapter-9-capstone
 title: Capstone Mini Project
 sidebar_label: Chapter 9
 sidebar_position: 9
----
+
 
 # Capstone Mini Project — Simulated Humanoid
 
@@ -15,7 +15,7 @@ In this project, you will **combine everything** you learned:
 - AI models for vision, voice, and action  
 - Humanoid movement and planning  
 
----
+
 
 ## 1. Project Goal
 
@@ -30,7 +30,7 @@ Make a **simulated humanoid robot** that can:
 Example command:  
 > “Pick up the red cup on the table.”
 
----
+
 
 ## 2. Step-by-Step Workflow
 
@@ -41,7 +41,7 @@ Example command:
 5. **Pick:** Grasp object with hand/fingers  
 6. **Report:** Say “Task completed”  
 
----
+
 
 ## 3. Tips for Success
 
@@ -50,7 +50,7 @@ Example command:
 - Use **small objects** for safety in real robots  
 - Log errors to debug movement and perception  
 
----
+
 
 ## Summary
 

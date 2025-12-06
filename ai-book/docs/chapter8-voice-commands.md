@@ -1,16 +1,16 @@
----
+
 id: chapter-8-voice-commands
 title: Voice & Language Commands
 sidebar_label: Chapter 8
 sidebar_position: 8
----
+
 
 # Voice & Language Commands
 
 Robots can understand **human voice and instructions** using AI models.  
 This makes interacting with robots **easy and natural**.
 
----
+
 
 ## 1. Listening to Commands
 
@@ -18,7 +18,6 @@ This makes interacting with robots **easy and natural**.
 - Voice model (e.g., **OpenAI Whisper**) converts speech to text  
 - Example: “Pick up the red box” → robot understands the words  
 
----
 
 ## 2. Understanding Commands
 
@@ -30,7 +29,7 @@ This makes interacting with robots **easy and natural**.
     2. Pick up trash  
     3. Place in bin  
 
----
+
 
 ## 3. Combining with Vision
 
@@ -38,7 +37,7 @@ This makes interacting with robots **easy and natural**.
 - Confirms: “Is this the red box?”  
 - Uses AI to identify and locate objects  
 
----
+
 
 ## 4. Executing Actions
 
@@ -46,7 +45,7 @@ This makes interacting with robots **easy and natural**.
 - Follows planned steps safely  
 - Adjusts movement using **sensor feedback**  
 
----
+
 
 ## Summary
 

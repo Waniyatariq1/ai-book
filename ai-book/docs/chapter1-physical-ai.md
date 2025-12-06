@@ -1,9 +1,9 @@
----
+
 id: chapter-1-physical-ai
 title: Introduction to Physical AI
 sidebar_label: Chapter 1
 sidebar_position: 1
----
+
 
 # Introduction to Physical AI
 
@@ -16,7 +16,7 @@ Robots with Physical AI can:
 - Listen to voice commands  
 - Pick up and manipulate objects  
 
----
+
 
 ## Why Humanoid Robots?
 
@@ -32,7 +32,7 @@ Examples:
 - Unitree G1/H1  
 - Agility Digit  
 
----
+
 
 ## Embodied Intelligence
 
@@ -43,7 +43,7 @@ Sensors + motors + brain = learning in real-world conditions.
 **Motors**: Muscles (servos, BLDC motors)  
 **Brain**: Controls movement and decisions (ROS 2 + AI models)  
 
----
+
 
 ## What You Will Learn in This Book
 
@@ -55,7 +55,7 @@ By the end, you will be able to:
 - Train AI to help robots move and act  
 - Make a simulated humanoid follow commands  
 
----
+
 
 ## Summary
 

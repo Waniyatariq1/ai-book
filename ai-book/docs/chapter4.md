@@ -1,9 +1,9 @@
----
+
 id: chapter-4-simulation
 title: Simulation: Gazebo & Unity
 sidebar_label: Chapter 4
 sidebar_position: 4
----
+
 # Simulation: Gazebo & Unity
 
 Before using a real robot, we **simulate it in a computer**.  
@@ -14,7 +14,7 @@ This is called a **digital twin**. Simulation helps us:
 - Train robots without physical hardware  
 - Save time and reduce cost  
 
----
+
 
 ## 1. Gazebo Simulation
 
@@ -31,7 +31,6 @@ This is called a **digital twin**. Simulation helps us:
 - Detect and avoid obstacles  
 - Pick up virtual objects  
 
----
 
 ## 2. Unity Simulation
 
@@ -47,7 +46,7 @@ This is called a **digital twin**. Simulation helps us:
 - Simulate sensors and objects  
 - Test AI navigation visually  
 
----
+
 
 ## 3. Benefits of Simulation
 
@@ -56,7 +55,7 @@ This is called a **digital twin**. Simulation helps us:
 - **Fast experimentation** → try multiple scenarios quickly  
 - **Train AI** → prepare models for real-world deployment  
 
----
+
 
 ## Summary
 
